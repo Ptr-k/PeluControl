@@ -1,0 +1,20 @@
+:root {
+  text-align: center;
+  margin-top: 10%;
+  margin-left: 40%;
+}
+
+#content {
+  padding: 15px;
+  background-color: rgb(104, 104, 104);
+  color: white;
+  border-radius: 15px;
+  height: 150px;
+  width: 300px;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+#content li {
+  list-style: none;
+  text-align: justify;
+}
